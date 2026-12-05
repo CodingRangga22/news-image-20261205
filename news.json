@@ -1,0 +1,624 @@
+{
+ "edition": "Saturday 5 December 2026",
+ "masthead": "SATURDAY 5 DECEMBER 2026",
+ "stories": [
+  {
+   "event_local_datetime": "2026-12-05T09:00:00+05:00",
+   "event_location": "Reko Diq, Chagai District, Balochistan, Pakistan",
+   "event_timezone": "Asia/Karachi",
+   "event_utc_datetime": "2026-12-05T04:00:00Z",
+   "first_reported": "AP copy published by WAMC on 5 December 2026 and AAP's report dated 5 December 2026",
+   "id": "reko-diq-attack",
+   "image": "assets/img-reko-diq-attack.png",
+   "label": "Gunmen kill 5 at Reko Diq mine camp",
+   "lat": 29.05,
+   "lon": 62.33,
+   "primary_basis": "EVENT: mine camp attack in Chagai district reported 5 December 2026; a provincial official said four civilians and one security-force member were killed, about two dozen people held hostage including foreign nationals, and about 950 workers secured (event clock time not stated by sources; nominal morning stamp)",
+   "region": "South Asia",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://aapnews.aap.com.au/news/militants-kill-five-at-pakistan-mine-aussie-hostages": "2026-12-05",
+    "https://www.wamc.org/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage": "2026-12-05"
+   },
+   "sources": [
+    "https://www.wamc.org/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "https://aapnews.aap.com.au/news/militants-kill-five-at-pakistan-mine-aussie-hostages"
+   ],
+   "tier": 1
+  },
+  {
+   "event_local_datetime": "2026-12-05T09:00:00+03:00",
+   "event_location": "Doha, Qatar",
+   "event_timezone": "Asia/Qatar",
+   "event_utc_datetime": "2026-12-05T06:00:00Z",
+   "first_reported": "Reports dated 5 December 2026 of the forum's opening session in Doha",
+   "id": "doha-forum-dialogue",
+   "image": "assets/img-doha-forum-dialogue.png",
+   "label": "Qatar PM opens Doha Forum urging dialogue",
+   "lat": 25.28,
+   "lon": 51.53,
+   "primary_basis": "EVENT: the Qatar prime minister opened the Doha Forum on Saturday 5 December 2026 calling for dialogue to save lives, as leaders voiced frustration over the stalled US-Iran conflict and Gaza strikes (opening clock time not stated; nominal morning stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://haitigazette.com/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond/": "2026-12-05",
+    "https://tru.express/news/4981ca9e-9811-4eda-a9e5-1ba113bd8167": "2026-12-05"
+   },
+   "sources": [
+    "https://haitigazette.com/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond/",
+    "https://tru.express/news/4981ca9e-9811-4eda-a9e5-1ba113bd8167"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T14:00:00+03:00",
+   "event_location": "Doha, Qatar",
+   "event_timezone": "Asia/Qatar",
+   "event_utc_datetime": "2026-12-05T11:00:00Z",
+   "first_reported": "Reports published 5 December 2026 of the Al Jazeera on-stage interview at the Doha Forum",
+   "id": "araghchi-doha",
+   "image": "assets/img-araghchi-doha.png",
+   "label": "Iran's Araghchi: US war goals failed",
+   "lat": 25.29,
+   "lon": 51.54,
+   "primary_basis": "EVENT: Iran's foreign minister Abbas Araghchi told a Doha Forum session on 5 December 2026 that US war goals had failed and urged a negotiated solution (session clock time not stated; nominal afternoon stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://360livenews.com/story.php?id=2255277": "2026-12-05",
+    "https://grenadachronicle.com/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution/": "2026-12-05"
+   },
+   "sources": [
+    "https://grenadachronicle.com/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution/",
+    "https://360livenews.com/story.php?id=2255277"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T15:00:00+03:00",
+   "event_location": "Doha, Qatar",
+   "event_timezone": "Asia/Qatar",
+   "event_utc_datetime": "2026-12-05T12:00:00Z",
+   "first_reported": "Reuters report datelined Doha, 5 December 2026, and CNN's report dated 5 December 2026",
+   "id": "mi6-ai-warning",
+   "image": "assets/img-mi6-ai-warning.png",
+   "label": "MI6 chief warns of catastrophic AI risks",
+   "lat": 25.27,
+   "lon": 51.52,
+   "primary_basis": "EVENT: MI6 chief Blaise Metreweli warned at Doha on 5 December 2026 of potentially catastrophic risks from artificial intelligence (speech clock time not stated; nominal afternoon stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://krro.com/2026/12/05/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/": "2026-12-05",
+    "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl?cid=external-feeds_iluminar_meta": "2026-12-05"
+   },
+   "sources": [
+    "https://krro.com/2026/12/05/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/",
+    "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl?cid=external-feeds_iluminar_meta"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T16:00:00+03:00",
+   "event_location": "Doha, Qatar",
+   "event_timezone": "Asia/Qatar",
+   "event_utc_datetime": "2026-12-05T13:00:00Z",
+   "first_reported": "Reports dated 5 December 2026 of the meeting on the sidelines of the 2026 Doha Forum",
+   "id": "saudi-iran-fms",
+   "image": "assets/img-saudi-iran-fms.png",
+   "label": "Saudi-Iran ministers meet",
+   "lat": 25.3,
+   "lon": 51.55,
+   "primary_basis": "EVENT: Saudi foreign minister Prince Faisal bin Farhan met Iran's Abbas Araghchi on the sidelines of the Doha Forum on 5 December 2026 and discussed resolving issues through dialogue and diplomatic channels (clock time not stated; nominal afternoon stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://alriyadhdaily.com/article/0335d01016ff419e9335df104f594857": "2026-12-05",
+    "https://newsy.in/world/araghchi-doha-forum/": "2026-12-05"
+   },
+   "sources": [
+    "https://alriyadhdaily.com/article/0335d01016ff419e9335df104f594857",
+    "https://newsy.in/world/araghchi-doha-forum/"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T09:00:00+03:00",
+   "event_location": "Farasan Islands, Saudi Arabia (Saudi statement)",
+   "event_timezone": "Asia/Riyadh",
+   "event_utc_datetime": "2026-12-05T06:00:00Z",
+   "first_reported": "Saudi Press Agency statement of 5 December 2026 and Xinhua's report datelined Riyadh, 5 December 2026",
+   "id": "farasan-houthi-missile",
+   "image": "assets/img-farasan-houthi-missile.png",
+   "label": "Houthi missile hits Farasan pier",
+   "lat": 16.7,
+   "lon": 42.12,
+   "primary_basis": "EVENT: the Saudi-led coalition said a Houthi ballistic missile struck the marine pier at Farasan Port on Saturday 5 December 2026, causing limited material damage and no casualties (strike clock time not stated; nominal morning stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://www.spa.gov.sa/en/N2743495": "2026-12-05",
+    "http://chinaview.cn/20261205/fab2cc4902ee49f29ac6574c12108347/c.html": "2026-12-05"
+   },
+   "sources": [
+    "https://www.spa.gov.sa/en/N2743495",
+    "http://chinaview.cn/20261205/fab2cc4902ee49f29ac6574c12108347/c.html"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T12:00:00+03:00",
+   "event_location": "Sanaa, Yemen",
+   "event_timezone": "Asia/Aden",
+   "event_utc_datetime": "2026-12-05T09:00:00Z",
+   "first_reported": "Fox News report and Reuters copy carried by Midwest Communications, both on the coalition's Saturday announcements",
+   "id": "saudi-coalition-yemen",
+   "image": "assets/img-saudi-coalition-yemen.png",
+   "label": "Coalition opens Houthi operation",
+   "lat": 15.35,
+   "lon": 44.2,
+   "primary_basis": "DISCLOSURE: on Saturday 5 December 2026 the Saudi-led coalition announced a decisive response operation against the Houthis, warning civilians to evacuate an oil facility near Sanaa (announcement clock time not stated; nominal midday stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts": "2026-12-05",
+    "https://cpanel.mwcradio.com/news/articles/2026/dec/04/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-towards-riyadh-region/1561020/?refer-section=world": "2026-12-05"
+   },
+   "sources": [
+    "https://foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts",
+    "https://cpanel.mwcradio.com/news/articles/2026/dec/04/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-towards-riyadh-region/1561020/?refer-section=world"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T10:00:00+04:00",
+   "event_location": "Off Fujairah, United Arab Emirates",
+   "event_timezone": "Asia/Dubai",
+   "event_utc_datetime": "2026-12-05T06:00:00Z",
+   "first_reported": "Arab News (AFP) report and Gulf News report, both dated 5 December 2026",
+   "id": "tanker-attack-uae",
+   "image": "assets/img-tanker-attack-uae.png",
+   "label": "Tankers attacked off UAE",
+   "lat": 25.12,
+   "lon": 56.34,
+   "primary_basis": "EVENT: tankers including the Indian MT Desh Viraat were attacked off Fujairah; the attack time was not stated in the reports used, nominal morning stamp inside the window",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://gulfnews.com/uae/tanker-attacked-off-uae-coast-fujairah-1.500362855": "2026-12-05",
+    "https://www.arabnews.com/node/2630427/uae": "2026-12-05"
+   },
+   "sources": [
+    "https://www.arabnews.com/node/2630427/uae",
+    "https://gulfnews.com/uae/tanker-attacked-off-uae-coast-fujairah-1.500362855"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T13:00:00+03:30",
+   "event_location": "Tehran, Iran",
+   "event_timezone": "Asia/Tehran",
+   "event_utc_datetime": "2026-12-05T09:30:00Z",
+   "first_reported": "Reuters report carried by KRRO on 5 December 2026 and Mehr News' report of 5 December 2026",
+   "id": "iran-f16-claim",
+   "image": "assets/img-iran-f16-claim.png",
+   "label": "Tehran: F-16 loss friendly fire",
+   "lat": 35.69,
+   "lon": 51.42,
+   "primary_basis": "DISCLOSURE: on 5 December 2026 Iran's military said the US F-16 lost on 4 December was downed by friendly fire; this is Iran's claim about a 4 December event, not a 5 December event (statement clock time not stated; nominal afternoon stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://en.mehrnews.com/news/227741/Iran-US-jet-downed-by-friendly-fire": "2026-12-05",
+    "https://krro.com/2026/12/05/iran-says-us-f16-downed-by-friendly-fire/": "2026-12-05"
+   },
+   "sources": [
+    "https://krro.com/2026/12/05/iran-says-us-f16-downed-by-friendly-fire/",
+    "https://en.mehrnews.com/news/227741/Iran-US-jet-downed-by-friendly-fire"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T08:00:00+02:00",
+   "event_location": "Gaza Strip",
+   "event_timezone": "Asia/Hebron",
+   "event_utc_datetime": "2026-12-05T06:00:00Z",
+   "first_reported": "Madhyamam report and Al Jazeera reporting carried by the St Lucia Chronicle, both dated 5 December 2026",
+   "id": "gaza-rain-camps",
+   "image": "assets/img-gaza-rain-camps.png",
+   "label": "Storm floods Gaza camps",
+   "lat": 31.42,
+   "lon": 34.38,
+   "primary_basis": "EVENT: heavy rain flooded Gaza refugee camps, with 12 camps reported affected on 5 December 2026 (rain began earlier; flooding reported across the day, nominal morning stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://madhyamamonline.com/middle-east/flooding-hits-12-displacement-camps-in-gaza-meningitis-cases-rise-1578983": "2026-12-05",
+    "https://stluciachronicle.com/enough-with-the-siege-gazas-residents-battle-floodwaters-and-disease/": "2026-12-05"
+   },
+   "sources": [
+    "https://madhyamamonline.com/middle-east/flooding-hits-12-displacement-camps-in-gaza-meningitis-cases-rise-1578983",
+    "https://stluciachronicle.com/enough-with-the-siege-gazas-residents-battle-floodwaters-and-disease/"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T14:00:00+02:00",
+   "event_location": "Beirut, Lebanon",
+   "event_timezone": "Asia/Beirut",
+   "event_utc_datetime": "2026-12-05T12:00:00Z",
+   "first_reported": "Reuters report datelined Beirut, 5 December 2026, carried by WTBX; Al Jazeera reporting carried by Grenada Chronicle; Arab News report of 5 December 2026",
+   "id": "beirut-hezbollah-protests",
+   "image": "assets/img-beirut-hezbollah-protests.png",
+   "label": "Hezbollah vows more protests",
+   "lat": 33.89,
+   "lon": 35.5,
+   "primary_basis": "EVENT: Hezbollah leader Naim Qassem said on Saturday 5 December 2026 that the group was launching a political campaign and vowed protests, as a fifth day of protests continued in Beirut (speech clock time not stated; nominal afternoon stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://www.arabnews.com/node/2630438/middle-east": "2026-12-05",
+    "https://wtbx.com/2026/12/05/hezbollah-chief-vows-more-protests-against-lebanese-government/": "2026-12-05",
+    "https://grenadachronicle.com/hezbollah-chief-vows-political-campaign-to-defend-groups-existence/": "2026-12-05"
+   },
+   "sources": [
+    "https://www.arabnews.com/node/2630438/middle-east",
+    "https://wtbx.com/2026/12/05/hezbollah-chief-vows-more-protests-against-lebanese-government/",
+    "https://grenadachronicle.com/hezbollah-chief-vows-political-campaign-to-defend-groups-existence/"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T14:00:00+03:00",
+   "event_location": "Doha, Qatar",
+   "event_timezone": "Asia/Qatar",
+   "event_utc_datetime": "2026-12-05T11:00:00Z",
+   "first_reported": "AFP report from Doha dated 5 December 2026, carried by NAMPA, and MENA Today's report of 5 December 2026",
+   "id": "syria-israel-deal",
+   "image": "assets/img-syria-israel-deal.png",
+   "label": "Syria awaits new Israeli govt",
+   "lat": 25.3,
+   "lon": 51.53,
+   "primary_basis": "DISCLOSURE: President Ahmed al-Sharaa told the Doha Forum on Saturday 5 December 2026 that Syria awaits a new Israeli government for a security deal (session clock time not stated; nominal afternoon stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://www.nampa.org/text/23083008": "2026-12-05",
+    "https://menatoday.info/news/sharaa-ready-to-sign-israel-deal-if-new-government-changes-course": "2026-12-05"
+   },
+   "sources": [
+    "https://www.nampa.org/text/23083008",
+    "https://menatoday.info/news/sharaa-ready-to-sign-israel-deal-if-new-government-changes-course"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T11:00:00+03:00",
+   "event_location": "Marib, Yemen",
+   "event_timezone": "Asia/Aden",
+   "event_utc_datetime": "2026-12-05T08:00:00Z",
+   "first_reported": "Arab News report published 5 December 2026 (its news graphic of 5 December 2026 and the Jadidan roundup carrying the Arab News item)",
+   "id": "yemen-army-operations",
+   "image": "assets/img-yemen-army-operations.png",
+   "label": "Yemen army: 553 operations",
+   "lat": 15.45,
+   "lon": 45.32,
+   "primary_basis": "DISCLOSURE: Yemen's army reported on 5 December 2026 that it had carried out 553 operations against the Houthis and claimed 121 fighters killed; the figures are the army's claim (announcement clock time not stated; nominal late-morning stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://www.instagram.com/p/Dgk32w7jF8r/": "2026-12-05",
+    "https://jadidan.news/en/article/256313/tankers-attacked-in-gulf-as-us": "2026-12-05"
+   },
+   "sources": [
+    "https://www.instagram.com/p/Dgk32w7jF8r/",
+    "https://jadidan.news/en/article/256313/tankers-attacked-in-gulf-as-us"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T08:00:00+00:00",
+   "event_location": "Banjul, The Gambia",
+   "event_timezone": "Africa/Banjul",
+   "event_utc_datetime": "2026-12-05T08:00:00Z",
+   "first_reported": "Reuters report published by AOL on 5 December 2026 and Al Jazeera's report of 5 December 2026",
+   "id": "gambia-election",
+   "image": "assets/img-gambia-election.png",
+   "label": "Gambians vote on Barrow term",
+   "lat": 13.45,
+   "lon": -16.58,
+   "primary_basis": "EVENT: Gambians voted on Saturday 5 December 2026 in a presidential election in which Adama Barrow seeks a third term (polling start not stated; nominal morning stamp)",
+   "region": "Africa",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://www.aljazeera.com/news/2026/12/5/gambians-vote-in-presidential-election-as-adama-barrow-seeks-third-term": "2026-12-05",
+    "https://www.aol.com/news/gambians-vote-president-barrows-third-085835133.html": "2026-12-05"
+   },
+   "sources": [
+    "https://www.aol.com/news/gambians-vote-president-barrows-third-085835133.html",
+    "https://www.aljazeera.com/news/2026/12/5/gambians-vote-in-presidential-election-as-adama-barrow-seeks-third-term"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T06:00:00+02:00",
+   "event_location": "Kyiv, Ukraine",
+   "event_timezone": "Europe/Kyiv",
+   "event_utc_datetime": "2026-12-05T04:00:00Z",
+   "first_reported": "Reuters report datelined Kyiv, 5 December 2026, carried by 947 The Beast and WTBX",
+   "id": "kyiv-russian-strikes",
+   "image": "assets/img-kyiv-russian-strikes.png",
+   "label": "Missiles, drones hit Ukraine",
+   "lat": 50.45,
+   "lon": 30.52,
+   "primary_basis": "EVENT: Russian attacks overnight and on Saturday morning 5 December 2026 killed four people in Kyiv and Kharkiv region, per President Zelenskiy via Reuters; 25 cruise missiles and 123 long-range drones were launched (barrage began overnight; nominal early stamp)",
+   "region": "Europe",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://947thebeast.com/2026/12/05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says/": "2026-12-05",
+    "https://wtbx.com/2026/12/05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says/": "2026-12-05"
+   },
+   "sources": [
+    "https://947thebeast.com/2026/12/05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says/",
+    "https://wtbx.com/2026/12/05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says/"
+   ],
+   "tier": 2
+  },
+  {
+   "event_local_datetime": "2026-12-05T12:00:00+01:00",
+   "event_location": "Brussels, Belgium",
+   "event_timezone": "Europe/Brussels",
+   "event_utc_datetime": "2026-12-05T11:00:00Z",
+   "first_reported": "Reuters report datelined Brussels, 5 December 2026, carried by WTBX and KRRO",
+   "id": "belgium-de-wever-talks",
+   "label": "De Wever calls Monday talks to save coalition",
+   "lat": 50.85,
+   "lon": 4.36,
+   "primary_basis": "DISCLOSURE: Belgian PM Bart De Wever recalled his coalition partners for Monday talks to avert a government collapse, reported 5 December 2026 (announcement clock time not stated; nominal midday stamp)",
+   "region": "Europe",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://wtbx.com/2026/12/05/belgiums-pm-calls-coalition-budget-talks-for-monday/": "2026-12-05",
+    "https://krro.com/2026/12/05/belgiums-pm-calls-coalition-budget-talks-for-monday/": "2026-12-05"
+   },
+   "sources": [
+    "https://wtbx.com/2026/12/05/belgiums-pm-calls-coalition-budget-talks-for-monday/",
+    "https://krro.com/2026/12/05/belgiums-pm-calls-coalition-budget-talks-for-monday/"
+   ],
+   "tier": 3
+  },
+  {
+   "event_local_datetime": "2026-12-05T12:00:00+01:00",
+   "event_location": "Aachen, Germany",
+   "event_timezone": "Europe/Berlin",
+   "event_utc_datetime": "2026-12-05T11:00:00Z",
+   "first_reported": "Reports dated 5 December 2026 of the organisers' announcement in Aachen",
+   "id": "carney-charlemagne-prize",
+   "label": "Canada's Carney to receive Charlemagne Prize",
+   "lat": 50.78,
+   "lon": 6.08,
+   "primary_basis": "DISCLOSURE: the Charlemagne Prize committee announced on 5 December 2026 that Canada PM Mark Carney will receive the prize (announcement clock time not stated; nominal midday stamp)",
+   "region": "Europe",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://brusselsreporter.com/europe/2026/mark-carney-receive-charlemagne-prize/": "2026-12-05",
+    "https://www.europesays.com/europe/197673/": "2026-12-05"
+   },
+   "sources": [
+    "https://brusselsreporter.com/europe/2026/mark-carney-receive-charlemagne-prize/",
+    "https://www.europesays.com/europe/197673/"
+   ],
+   "tier": 3
+  },
+  {
+   "event_local_datetime": "2026-12-05T12:00:00+01:00",
+   "event_location": "Rome, Italy",
+   "event_timezone": "Europe/Rome",
+   "event_utc_datetime": "2026-12-05T11:00:00Z",
+   "first_reported": "Reuters report datelined Rome, 5 December 2026, carried by WTBX and EuropeSays",
+   "id": "italy-encryption-warning",
+   "label": "Italy urges encryption mapping for AI era",
+   "lat": 41.9,
+   "lon": 12.5,
+   "primary_basis": "DISCLOSURE: Italy's cyber agency urged firms and public bodies on 5 December 2026 to map their encryption systems against AI and quantum threats (clock time not stated; nominal midday stamp)",
+   "region": "Europe",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://wtbx.com/2026/12/05/italy-urges-firms-to-map-encryption-systems-as-ai-quantum-threats-grow/": "2026-12-05",
+    "https://www.europesays.com/italy/69236/": "2026-12-05"
+   },
+   "sources": [
+    "https://wtbx.com/2026/12/05/italy-urges-firms-to-map-encryption-systems-as-ai-quantum-threats-grow/",
+    "https://www.europesays.com/italy/69236/"
+   ],
+   "tier": 3
+  },
+  {
+   "event_local_datetime": "2026-12-05T12:00:00-04:00",
+   "event_location": "Western Venezuela (convoy en route to Portuguesa)",
+   "event_timezone": "America/Caracas",
+   "event_utc_datetime": "2026-12-05T16:00:00Z",
+   "first_reported": "Reuters witness report dated 5 December 2026, carried by KRRO and WTBX",
+   "id": "machado-convoy-pelted",
+   "label": "Machado convoy pelted",
+   "lat": 9.2,
+   "lon": -69.2,
+   "primary_basis": "EVENT: objects including stones and bottles were thrown at opposition leader Maria Corina Machado's convoy in western Venezuela on Saturday 5 December 2026, per a Reuters witness; no injuries were reported (clock time not stated; nominal midday stamp)",
+   "region": "Latin America",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://krro.com/2026/12/05/convoy-of-venezuelan-opposition-leader-machado-targeted-with-stones-bottles/": "2026-12-05",
+    "https://wtbx.com/2026/12/05/convoy-of-venezuelan-opposition-leader-machado-targeted-with-stones-bottles/": "2026-12-05"
+   },
+   "sources": [
+    "https://krro.com/2026/12/05/convoy-of-venezuelan-opposition-leader-machado-targeted-with-stones-bottles/",
+    "https://wtbx.com/2026/12/05/convoy-of-venezuelan-opposition-leader-machado-targeted-with-stones-bottles/"
+   ],
+   "tier": 2,
+   "image": "assets/img-machado-convoy-pelted.png"
+  },
+  {
+   "event_local_datetime": "2026-12-05T15:00:00+03:00",
+   "event_location": "Doha, Qatar",
+   "event_timezone": "Asia/Qatar",
+   "event_utc_datetime": "2026-12-05T12:00:00Z",
+   "first_reported": "Reuters report carried by BOE Report on 5 December 2026 and EuropeSays' report of 5 December 2026",
+   "id": "qatar-lng-hormuz-delay",
+   "label": "Hormuz delays LNG expansion",
+   "lat": 25.3,
+   "lon": 51.56,
+   "primary_basis": "DISCLOSURE: energy minister Saad al-Kaabi said at the Doha Forum on Saturday 5 December 2026 that Hormuz shipping disruption will delay parts of the North Field LNG expansion, with losses in the billions (session clock time not stated; nominal afternoon stamp)",
+   "region": "Middle East",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://boereport.com/2026/12/05/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says/": "2026-12-05",
+    "https://www.europesays.com/3423025/": "2026-12-05"
+   },
+   "sources": [
+    "https://boereport.com/2026/12/05/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says/",
+    "https://www.europesays.com/3423025/"
+   ],
+   "tier": 2,
+   "image": "assets/img-qatar-lng-hormuz-delay.png"
+  },
+  {
+   "event_local_datetime": "2026-12-05T12:30:00+00:00",
+   "event_location": "Stamford Bridge, London, England",
+   "event_timezone": "Europe/London",
+   "event_utc_datetime": "2026-12-05T12:30:00Z",
+   "first_reported": "Reuters match report dated 5 December 2026 and Liverpool FC's official match report",
+   "id": "chelsea-liverpool",
+   "label": "Chelsea beat Liverpool",
+   "lat": 51.48,
+   "lon": -0.19,
+   "primary_basis": "EVENT: Premier League match at Stamford Bridge on Saturday 5 December 2026, Chelsea 3-0 Liverpool (Caicedo 17, Emegha 82, Estevao 87)",
+   "region": "Europe",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://www.liverpoolfc.com/news/match-report-chelsea-liverpool-premier-league-dec-2026": "2026-12-05",
+    "https://www.reuters.com/sports/soccer/chelsea-outclass-liverpool-3-0-lift-gloom-2026-12-05/": "2026-12-05"
+   },
+   "sources": [
+    "https://www.reuters.com/sports/soccer/chelsea-outclass-liverpool-3-0-lift-gloom-2026-12-05/",
+    "https://www.liverpoolfc.com/news/match-report-chelsea-liverpool-premier-league-dec-2026"
+   ],
+   "tier": 2,
+   "image": "assets/img-chelsea-liverpool.png"
+  },
+  {
+   "event_local_datetime": "2026-12-05T18:00:00+01:00",
+   "event_location": "U-Power Stadium, Monza, Italy",
+   "event_timezone": "Europe/Rome",
+   "event_utc_datetime": "2026-12-05T17:00:00Z",
+   "first_reported": "Football Italia report dated 5 December 2026 and Flashscore's report of 5 December 2026",
+   "id": "monza-como",
+   "label": "Monza beat Como 2-0 in Serie A",
+   "lat": 45.58,
+   "lon": 9.31,
+   "primary_basis": "EVENT: Serie A match at Monza on Saturday 5 December 2026, Monza 2-0 Como (Varela 29, Mangas 56); kickoff clock time not stated in the reports used, nominal evening stamp",
+   "region": "Europe",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://football-italia.net/serie-a-monza-2-0-como-nightmare-week-fabregas/": "2026-12-05",
+    "https://www.flashscore.co.uk/news/varela-continues-hot-streak-as-monza-stun-como-in-serie-a/Eujt5WuH/": "2026-12-05"
+   },
+   "sources": [
+    "https://football-italia.net/serie-a-monza-2-0-como-nightmare-week-fabregas/",
+    "https://www.flashscore.co.uk/news/varela-continues-hot-streak-as-monza-stun-como-in-serie-a/Eujt5WuH/"
+   ],
+   "tier": 3
+  },
+  {
+   "event_local_datetime": "2026-12-05T14:00:00+09:00",
+   "event_location": "Chiba, Japan",
+   "event_timezone": "Asia/Tokyo",
+   "event_utc_datetime": "2026-12-05T05:00:00Z",
+   "first_reported": "J.LEAGUE official report of the 5 December 2026 round and TheStatsAPI's results listing",
+   "id": "j1-league-round",
+   "label": "J1: JEF United edge Kashima 3-2",
+   "lat": 35.58,
+   "lon": 140.12,
+   "primary_basis": "EVENT: J1 League round played Saturday 5 December 2026: JEF United Chiba 3-2 Kashima, Urawa 0-0 Nagoya, Tokyo Verdy 1-0 Kyoto, Cerezo Osaka 1-1 Mito (kickoff clock times not stated; nominal afternoon stamp)",
+   "region": "East Asia",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://www.jleague.jp/en/news/article/35540/": "2026-12-05",
+    "https://www.thestatsapi.com/football/league/j1-league/results": "2026-12-05"
+   },
+   "sources": [
+    "https://www.jleague.jp/en/news/article/35540/",
+    "https://www.thestatsapi.com/football/league/j1-league/results"
+   ],
+   "tier": 3
+  },
+  {
+   "event_local_datetime": "2026-12-05T14:00:00+09:00",
+   "event_location": "Gimcheon, South Korea",
+   "event_timezone": "Asia/Seoul",
+   "event_utc_datetime": "2026-12-05T05:00:00Z",
+   "first_reported": "TheStatsAPI's K League 1 results listing and Star News Korea's report dated 5 December 2026",
+   "id": "k-league-round",
+   "label": "K League: Gimcheon rout Pohang 4-1",
+   "lat": 36.14,
+   "lon": 128.09,
+   "primary_basis": "EVENT: K League 1 final round played Saturday 5 December 2026 at 14:00 local: Gimcheon 4-1 Pohang, Anyang 1-0 Gwangju, Jeju 3-0 Bucheon",
+   "region": "East Asia",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://www.starnewskorea.com/en/sports/2026/12/05/2026120512453649431": "2026-12-05",
+    "https://www.thestatsapi.com/football/league/k-league-1/results": "2026-12-05"
+   },
+   "sources": [
+    "https://www.thestatsapi.com/football/league/k-league-1/results",
+    "https://www.starnewskorea.com/en/sports/2026/12/05/2026120512453649431"
+   ],
+   "tier": 3
+  },
+  {
+   "event_local_datetime": "2026-12-05T14:00:00+09:00",
+   "event_location": "Kofu, Japan",
+   "event_timezone": "Asia/Tokyo",
+   "event_utc_datetime": "2026-12-05T05:00:00Z",
+   "first_reported": "J.LEAGUE official report of the 5 December 2026 round and TheStatsAPI's results listing",
+   "id": "j2-league-round",
+   "label": "J2: Sagan Tosu win 3-1 at Kofu",
+   "lat": 35.65,
+   "lon": 138.59,
+   "primary_basis": "EVENT: J2 League matches played Saturday 5 December 2026, including Ventforet Kofu 1-3 Sagan Tosu and Yokohama FC 3-1 Vanraure Hachinohe (kickoff clock times not stated; nominal afternoon stamp)",
+   "region": "East Asia",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://www.jleague.jp/en/j2/match/": "2026-12-05",
+    "https://www.jleague.jp/en/news/article/35541/": "2026-12-05"
+   },
+   "sources": [
+    "https://www.jleague.jp/en/news/article/35541/",
+    "https://www.jleague.jp/en/j2/match/"
+   ],
+   "tier": 3
+  },
+  {
+   "event_local_datetime": "2026-12-05T14:00:00+09:00",
+   "event_location": "Sagamihara, Japan",
+   "event_timezone": "Asia/Tokyo",
+   "event_utc_datetime": "2026-12-05T05:00:00Z",
+   "first_reported": "J.LEAGUE official report of the 5 December 2026 round and Soccer Association's results listing",
+   "id": "j3-league-round",
+   "label": "J3: Sagamihara beat Gunma 3-0",
+   "lat": 35.53,
+   "lon": 139.39,
+   "primary_basis": "EVENT: J3 League matches played Saturday 5 December 2026, including SC Sagamihara 3-0 Thespa Gunma and Giravanz Kitakyushu 0-2 Tochigi SC (kickoff clock times not stated; nominal afternoon stamp)",
+   "region": "East Asia",
+   "reported_date": "2026-12-05",
+   "source_dates": {
+    "https://www.jleague.jp/en/news/article/35542/": "2026-12-05",
+    "https://www.soccerassociation.com/42/2627/index2.htm": "2026-12-05"
+   },
+   "sources": [
+    "https://www.jleague.jp/en/news/article/35542/",
+    "https://www.soccerassociation.com/42/2627/index2.htm"
+   ],
+   "tier": 3
+  }
+ ]
+}
